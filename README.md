@@ -1,7 +1,7 @@
 # COMP 3512 - Fall 2026 
 Assignment 3 - Node API
 ## Overview
-In this assignment, various APIs are created using the provided JSON files - artists.json, galleries.json, and paintings-nested.json - where the page results in filtered JSON data. It makes use of Node and express to manage the different routes.
+In this assignment, various APIs are created using the provided JSON files - artists.json, galleries.json, and paintings-nested.json - where the page results in filtered JSON data. It makes use of Node and Express to manage the different routes.
 
 ## Main Files
 | File                  | Description                                                                                                         |
